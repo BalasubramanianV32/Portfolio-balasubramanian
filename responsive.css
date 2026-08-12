@@ -1,0 +1,82 @@
+/* =========================================================
+   BALASUBRAMANIAN V — RESPONSIVE OVERRIDES
+   ========================================================= */
+
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  
+  .terminal-window {
+    max-width: 100%;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .statusbar nav.nav-desktop {
+    display: none;
+  }
+
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .badge-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .arch-flow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .arch-arrow {
+    transform: rotate(90deg);
+    margin: 2px 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 40px 0 56px;
+  }
+
+  .hero-title h1 {
+    font-size: 34px;
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .cmd-palette-box {
+    width: 95%;
+  }
+}
